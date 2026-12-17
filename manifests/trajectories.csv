@@ -1,0 +1,7 @@
+replica,source_member,member,bytes,sha256,atoms,frames,precision_nm,first_ns,last_ns,spacing_ps
+C01_R1,C01_200ns_structural_preprocessing_2026-11-21_01/C01_R1/protein_unfitted.xtc,C01_R1/protein_unfitted.xtc,2961364208,df979aa6c8efa0948caa9657ba0007d2299a54f9762ecd44ad219901b6c83263,29284,20000,0.0001,0.005,199.995,10
+C01_R2,C01_200ns_structural_preprocessing_2026-11-21_01/C01_R2/protein_unfitted.xtc,C01_R2/protein_unfitted.xtc,2959447932,2f5af3ed3d2134812003a2e8ee38420dd2f50929d4b85a7edb6b283aee2fdc99,29284,20000,0.0001,0.005,199.995,10
+C01_R3,C01_200ns_structural_preprocessing_2026-11-21_01/C01_R3/protein_unfitted.xtc,C01_R3/protein_unfitted.xtc,2961187508,0b64782cda78bdcf588fe385e4b6bbe8c766f7333db5340d8eae7737160ff95b,29284,20000,0.0001,0.005,199.995,10
+C02_R1,C02_200ns_structural_preprocessing_2026-11-23_01/C02_R1/protein_unfitted.xtc,C02_R1/protein_unfitted.xtc,2872443112,fb2486adc65c4040c7a19484b559108c007ece45ac677104d09fec2b81c89d37,28420,20000,0.0001,0.005,199.995,10
+C02_R2,C02_200ns_structural_preprocessing_2026-11-23_01/C02_R2/protein_unfitted.xtc,C02_R2/protein_unfitted.xtc,2872325488,b756b63e69be1f87283f23c84edc7da9d29eda6a30a62f07f93b8ec628b93cf7,28420,20000,0.0001,0.005,199.995,10
+C02_R3,C02_200ns_structural_preprocessing_2026-11-23_01/C02_R3/protein_unfitted.xtc,C02_R3/protein_unfitted.xtc,2870823252,81f04c24d0f628f2b7da5934d99308f94716ae7e54ba56de31a16016cecc0932,28420,20000,0.0001,0.005,199.995,10

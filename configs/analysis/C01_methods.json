@@ -1,0 +1,185 @@
+{
+  "version": 3,
+  "coordinate_unit": "nm",
+  "time_unit": "production ns, origin global 2375 ps",
+  "frames_per_replica": 20000,
+  "spacing_ps": 10,
+  "contact_cutoffs_nm": [
+    0.4,
+    0.45,
+    0.5
+  ],
+  "primary_contact_cutoff_nm": 0.45,
+  "contact_numeric_tolerance_nm": 1e-06,
+  "contact_atoms": "all noncap heavy atoms; cap contacts exported separately; TYS retained",
+  "references": [
+    "common minimum",
+    "first production frame of each replica"
+  ],
+  "HB_definition": "N/O donor bonded to explicit H; chemically mapped N/O acceptors; donor\u2013acceptor <=0.30 nm, D-H-A >=150 deg. Sulfur-centered H bonds excluded. Caps flagged separately.",
+  "HB_acceptors": {
+    "backbone": [
+      "O",
+      "OT1",
+      "OT2"
+    ],
+    "ASP": [
+      "OD1",
+      "OD2"
+    ],
+    "GLU": [
+      "OE1",
+      "OE2"
+    ],
+    "ASN": [
+      "OD1"
+    ],
+    "GLN": [
+      "OE1"
+    ],
+    "SER": [
+      "OG"
+    ],
+    "THR": [
+      "OG1"
+    ],
+    "TYR": [
+      "OH"
+    ],
+    "HSD": [
+      "NE2"
+    ],
+    "HSE": [
+      "ND1"
+    ],
+    "HSP": [],
+    "TYS": [
+      "OH",
+      "O1",
+      "O2",
+      "O3"
+    ],
+    "caps": [
+      "OY"
+    ]
+  },
+  "salt_positive": {
+    "LYS": [
+      "NZ"
+    ],
+    "ARG": [
+      "NE",
+      "NH1",
+      "NH2"
+    ],
+    "HSP": [
+      "ND1",
+      "NE2"
+    ]
+  },
+  "salt_negative": {
+    "ASP": [
+      "OD1",
+      "OD2"
+    ],
+    "GLU": [
+      "OE1",
+      "OE2"
+    ],
+    "TYS": [
+      "O1",
+      "O2",
+      "O3"
+    ]
+  },
+  "salt_terminal_groups": "Add free N termini with >=2 bonded H, and OT1/OT2 C termini; no HSD/HSE positive groups",
+  "salt_cutoff_nm": 0.4,
+  "SASA": {
+    "method": "Shrake\u2013Rupley Fibonacci spheres; heavy atoms including caps",
+    "radii_nm": {
+      "C": 0.17,
+      "N": 0.155,
+      "O": 0.152,
+      "S": 0.18
+    },
+    "probe_nm": 0.14,
+    "points": 960,
+    "pilot_points": 1920,
+    "cadence_ps": 100,
+    "geometry": "finite tracked whole assembly, no reimaging/PBC",
+    "reported_quantity": "SASA(A)+SASA(B)-SASA(AB), total loss; half-area separate",
+    "cap_loss": "separately counted within total surface loss",
+    "resolution_acceptance": "abs(loss960-loss1920) <= max(0.3 nm2, 5% of abs(loss1920)) at first/middle/last SASA samples",
+    "native_acceptance": "abs(loss960-native960) <= max(0.5 nm2, 7.5% of abs(native960)) on each first production structure"
+  },
+  "periodic_diagnostics": "MIC contact pairs whose direct continuous separation exceeds cutoff; periodic self-image proximity sampled with SASA",
+  "motion": "Backbone self-fit RMSD to both references; mass-weighted Rg; per-domain CA fits; CSMD1 displacement/orientation after MG1\u20135 and scaffold fits; CA RMSF in self/MG/scaffold/domain frames",
+  "blocks_ns": 10,
+  "replicate_summary": "equal-weight replicate means; show all three; no pooled-frame CI",
+  "autocorrelation": "Descriptive initial-positive autocorrelation sum for scalars; observable-dependent ESS, no stationarity or convergence claim",
+  "endpoint_energy_calculation": false,
+  "candidate": "C01",
+  "protein_atoms": 29284,
+  "CSMD1_fragment_inclusive": [
+    2620,
+    2914
+  ],
+  "CSMD1_domains": [
+    "SCR17",
+    "SCR18",
+    "SCR19",
+    "SCR20",
+    "SCR21"
+  ],
+  "C4b_CA": 1618,
+  "CSMD1_CA": 295,
+  "duration_ns": 200,
+  "first25_duration_ns": 25,
+  "production_origin_ps": 2375,
+  "first_saved_ps": 2380,
+  "last_saved_ps": 202370,
+  "block_count": 20,
+  "resource_guard": "50- and 500-frame pilots, twofold remaining-work estimate and 600-second reserve",
+  "analysis_windows_ns": {
+    "full200": [
+      0,
+      200
+    ],
+    "first100": [
+      0,
+      100
+    ],
+    "second100": [
+      100,
+      200
+    ],
+    "quarter1": [
+      0,
+      50
+    ],
+    "quarter2": [
+      50,
+      100
+    ],
+    "quarter3": [
+      100,
+      150
+    ],
+    "quarter4": [
+      150,
+      200
+    ],
+    "first25": [
+      0,
+      25
+    ],
+    "last10": [
+      190,
+      200
+    ]
+  },
+  "domain_motion": "CSMD1 SCR17\u2013SCR21 centroid displacement and proper-rotation angle to the common minimum after MG1\u20135 and scaffold C4b fits; self-fit CA RMSD reported separately",
+  "first25_policy": "Exact first 2500 coordinate frames and 250 SASA samples, independent of the ten-nanosecond block partition",
+  "domain_leadership": "Unique maximum per-frame residue-pair count; positive ties and no-contact frames distinct; contact share counts pair observations, not binding-energy fractions",
+  "event_exports": "Primary contacts at all three cutoffs; explicit-H events; salt and cap-contact identities retained"
+}

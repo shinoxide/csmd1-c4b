@@ -1,0 +1,4 @@
+pose,run,model,CSMD1_fragment,C4b_fit_n_CA,C4b_fit_RMSD_A,CSMD1_FI_heavy_atom_pairs_below_2A,minimum_CSMD1_FI_distance_A
+C01,E2_D6_s100917,emref_295.pdb,SCR17-21,1564,0.5064,0,14.0705
+C02,E2_D4_s200917,emref_393.pdb,SCR23-26,1564,0.4284,0,23.7868
+E1,E1_D4_s100917,emref_22.pdb,SCR23-26,1564,0.9363,286,0.2074

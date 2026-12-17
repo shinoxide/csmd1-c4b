@@ -1,0 +1,18 @@
+; CHARMM-GUI force field and water model are preserved; no HMR.
+define = @DEFINE@
+integrator = steep
+emtol = @EMTOL@
+emstep = 0.01
+nsteps = 50000
+cutoff-scheme = Verlet
+nstlist = 20
+rlist = 1.2
+vdwtype = Cut-off
+vdw-modifier = Force-switch
+rvdw-switch = 1.0
+rvdw = 1.2
+coulombtype = PME
+rcoulomb = 1.2
+constraints = h-bonds
+constraint-algorithm = LINCS
+pbc = xyz

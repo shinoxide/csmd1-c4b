@@ -1,0 +1,29 @@
+C02 total-only Poisson-Boltzmann endpoint
+&cntrl
+ ntx=1, ntb=0, nsnb=99999, cut=999.0, 
+ ioutfm=0, imin=5, maxcyc=1, idecomp=2, dec_verbose=0, 
+ ipb=2, inp=1, 
+/
+&pb
+ epsin=1.0, epsout=80.0, smoothopt=1, 
+ istrng=150.0, pbtemp=310.15, 
+ radiopt=0, dprob=1.4, iprob=2.0, 
+ npbopt=0, solvopt=1, accept=0.001, 
+ maxitn=1000, fillratio=2.0, space=0.5, 
+ nbuffer=0, nfocus=2, fscale=8, 
+ npbgrid=1, arcres=0.25, bcopt=5, 
+ eneopt=2, frcopt=0, cutfd=5.0, 
+ cutnb=0.0, nsnba=1, npbverb=1, 
+ use_rmin=0, use_sav=0, 
+ cavity_surften=0.00542, 
+ cavity_offset=0.0, maxsph=400, 
+ maxarcdot=1500, epsmem=4.0, 
+ membraneopt=0, sasopt=0, 
+/
+Residues considered as receptor
+RES 1 1618
+END
+Residues to print
+RES 1 1618
+END
+END

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "C01",
+    "key": "E2_D6_s100917/emref_295.pdb",
+    "panel": [
+      "E2_D6_s100917/emref_295.pdb",
+      "E2_D6_s200917/emref_173.pdb",
+      "E2_D6_s300917/emref_370.pdb"
+    ],
+    "panel_metrics": [
+      {
+        "a": "E2_D6_s100917/emref_295.pdb",
+        "b": "E2_D6_s200917/emref_173.pdb",
+        "shared": 41,
+        "jaccard": 0.82,
+        "local": 0.5977596922502127,
+        "whole": 0.8752735672198656
+      },
+      {
+        "a": "E2_D6_s100917/emref_295.pdb",
+        "b": "E2_D6_s300917/emref_370.pdb",
+        "shared": 41,
+        "jaccard": 0.82,
+        "local": 0.4353676997806803,
+        "whole": 0.8032221566350882
+      },
+      {
+        "a": "E2_D6_s200917/emref_173.pdb",
+        "b": "E2_D6_s300917/emref_370.pdb",
+        "shared": 41,
+        "jaccard": 0.9111111111111111,
+        "local": 0.760020559424261,
+        "whole": 0.42959756853136577
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "key": "E2_D4_s200917/emref_393.pdb",
+    "panel": [
+      "E2_D4_s200917/emref_393.pdb",
+      "E2_D4_s100917/emref_30.pdb",
+      "E2_D4_s300917/emref_314.pdb"
+    ],
+    "panel_metrics": [
+      {
+        "a": "E2_D4_s200917/emref_393.pdb",
+        "b": "E2_D4_s100917/emref_30.pdb",
+        "shared": 40,
+        "jaccard": 0.5797101449275363,
+        "local": 1.9955537165488284,
+        "whole": 2.555778253853451
+      },
+      {
+        "a": "E2_D4_s200917/emref_393.pdb",
+        "b": "E2_D4_s300917/emref_314.pdb",
+        "shared": 46,
+        "jaccard": 0.7076923076923077,
+        "local": 1.1390866762056366,
+        "whole": 1.7510553177518133
+      },
+      {
+        "a": "E2_D4_s100917/emref_30.pdb",
+        "b": "E2_D4_s300917/emref_314.pdb",
+        "shared": 40,
+        "jaccard": 0.6896551724137931,
+        "local": 1.117423217222945,
+        "whole": 1.6033689677091794
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "key": "E2_D6_s200917/emref_186.pdb",
+    "panel": [
+      "E2_D6_s200917/emref_186.pdb",
+      "E2_D6_s100917/emref_226.pdb",
+      "E2_D6_s300917/emref_81.pdb"
+    ],
+    "panel_metrics": [
+      {
+        "a": "E2_D6_s200917/emref_186.pdb",
+        "b": "E2_D6_s100917/emref_226.pdb",
+        "shared": 44,
+        "jaccard": 0.8979591836734694,
+        "local": 0.24833652115572308,
+        "whole": 0.3737357062845573
+      },
+      {
+        "a": "E2_D6_s200917/emref_186.pdb",
+        "b": "E2_D6_s300917/emref_81.pdb",
+        "shared": 42,
+        "jaccard": 0.8571428571428571,
+        "local": 0.5602460523455265,
+        "whole": 1.0297537352791126
+      },
+      {
+        "a": "E2_D6_s100917/emref_226.pdb",
+        "b": "E2_D6_s300917/emref_81.pdb",
+        "shared": 45,
+        "jaccard": 0.9183673469387755,
+        "local": 0.4555927652638202,
+        "whole": 1.2105230577034345
+      }
+    ]
+  }
+]

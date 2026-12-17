@@ -1,0 +1,2 @@
+# Extended numerical replay. The compact example uses only the standard library.
+numpy==2.3.5
